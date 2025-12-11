@@ -1,0 +1,51 @@
+ProductID,ProductName,Category,UnitPrice
+1,Product_1,Home Decor,122
+2,Product_2,Clothing,455
+3,Product_3,Home Decor,368
+4,Product_4,Sports,290
+5,Product_5,Electronics,126
+6,Product_6,Sports,91
+7,Product_7,Sports,208
+8,Product_8,Clothing,40
+9,Product_9,Clothing,122
+10,Product_10,Home Decor,141
+11,Product_11,Home Decor,486
+12,Product_12,Home Decor,234
+13,Product_13,Home Decor,350
+14,Product_14,Furniture,478
+15,Product_15,Electronics,107
+16,Product_16,Electronics,392
+17,Product_17,Home Decor,119
+18,Product_18,Electronics,379
+19,Product_19,Home Decor,171
+20,Product_20,Furniture,150
+21,Product_21,Clothing,169
+22,Product_22,Furniture,328
+23,Product_23,Sports,277
+24,Product_24,Furniture,363
+25,Product_25,Home Decor,433
+26,Product_26,Home Decor,313
+27,Product_27,Furniture,405
+28,Product_28,Electronics,211
+29,Product_29,Electronics,463
+30,Product_30,Clothing,296
+31,Product_31,Home Decor,180
+32,Product_32,Home Decor,479
+33,Product_33,Home Decor,333
+34,Product_34,Electronics,41
+35,Product_35,Sports,272
+36,Product_36,Clothing,255
+37,Product_37,Furniture,364
+38,Product_38,Clothing,68
+39,Product_39,Electronics,494
+40,Product_40,Electronics,78
+41,Product_41,Clothing,189
+42,Product_42,Home Decor,495
+43,Product_43,Home Decor,207
+44,Product_44,Furniture,483
+45,Product_45,Sports,290
+46,Product_46,Sports,209
+47,Product_47,Clothing,465
+48,Product_48,Home Decor,194
+49,Product_49,Electronics,465
+50,Product_50,Sports,70
